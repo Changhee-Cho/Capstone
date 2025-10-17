@@ -1,0 +1,178 @@
+.movie_main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+article {
+  width:95%;
+  padding: 20px;
+  flex-direction: column;
+}
+.title {
+  margin-bottom: 10px;
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  align-items: center; /* 수직 중앙 정렬 */
+  justify-content: space-between; /* 좌측/우측 끝 배치 */
+}
+.title-text {
+  display: flex;
+}
+
+.movieinfo {
+  width: 100%;
+  display: flex;
+}
+.movieextrainfo {
+  width: 100%;
+}
+.info {
+  width: 100%;
+  display: flex;
+}
+.info > h4 {
+  color: orange;
+  width: 70px;
+  text-align: justify;
+}
+.info {
+  flex: 1;
+}
+.left {
+  width: 340px;
+}
+.left > img {
+  width: 100%;
+}
+.movieextrainfo {
+  width: 100%;
+}
+.message {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px; /* 각 게시물 사이 간격 */
+    border-radius: 8px;   /* 살짝 둥근 모서리 optional */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* optional 그림자 */
+    padding: 10px;        /* 내부 여백 optional */
+}
+
+.head {
+  width: 100%;
+}
+.author {
+  margin-left: 10px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+}
+.author_info{
+  margin-left:10px;
+  display:flex;
+  flex-direction: column;
+}
+.author > img{
+  width:30px;
+  height:30px;
+}
+.author h5 {
+  font-size: 0.875rem;
+}
+.author span {
+  font-size: 0.7rem;
+}
+.msg_body{
+  width:100%;
+}
+.imgbox{
+  width:100%;
+}
+.imgbox >img{
+  width:100%;
+}
+.msg_body .msg{
+  width:100%;
+  padding:10px;
+  font-size:1.1rem;
+}
+.commentbox {
+    width: 100%;
+    padding: 10px;
+    border-top: 1px solid lightgrey;
+    display: flex;
+    flex-direction: column; /* 중요: 수직으로 쌓기 */
+    gap: 10px; /* 댓글과 폼 사이 간격 */
+}
+
+.comments {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px; /* 댓글 간 간격 */
+}
+.comment_item {
+    padding: 5px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.875rem;
+
+    display: flex;
+    align-items: center; /* 세로 중앙 정렬 */
+}
+h1{
+  font-size:1.8rem;
+}
+
+.comment_item .delete-btn {
+    color: red;
+    font-size: 0.875rem;
+    text-decoration: none;
+    margin-left: auto;  /* 이 부분이 핵심! 삭제 버튼을 오른쪽 끝으로 밀어줌 */
+    cursor: pointer;
+}
+
+.comment_item .delete-btn:hover {
+    color: darkred;
+}
+
+.task{
+  font-size:0.825rem;
+  padding:10px;
+  color:darkblue;
+}
+
+form{
+  width:100%;
+}
+
+.commentbox form {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+}
+
+.commentbox input {
+  flex: 1;
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  outline: none;
+  font-size: 0.875rem;
+}
+
+.commentbox button {
+  border: none;
+  background: none;
+  font-weight: bold;
+  color: #3399ff;        /* 파란 글자 */
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.commentbox button:disabled {
+  color: #a0cfff;        /* 연한 파랑 */
+  cursor: default;
+}
